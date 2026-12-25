@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "sw-style-users-ui",
+  "name": "SW-Style Users UI",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "MIT",
+  "min_app_version": "0.71.0",
+  "summary": "SolidWorks-inspired Dark and Light UI themes and companion settings profile for SolidCraft.",
+  "tags": [
+    "theme",
+    "ui",
+    "dark",
+    "light",
+    "solidworks"
+  ]
+}
