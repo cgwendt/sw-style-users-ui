@@ -1,0 +1,31 @@
+{
+  "format": "solidcraft-theme/1",
+  "name": "SW-Style Light",
+  "base": "light",
+  "colors": {
+    "panel": "#e4e7ec",
+    "panel_header": "#d6dbe2",
+    "toolbar": "#dce0e6",
+    "timeline": "#d8dce3",
+    "dialog_bg": "#e8ebf0",
+    "dialog_body": "#f0f2f5",
+    "dialog_footer": "#dce0e6",
+    "overlay": "#e8ebf0f2",
+    "text": "#1c2128",
+    "accent": "#1b6ec2",
+    "border": "#b2b8c2",
+    "viewport_top": "#b5c5d8",
+    "viewport_bottom": "#f3f6fa",
+    "axis_x": "#d63b3b",
+    "axis_y": "#2f9e44",
+    "axis_z": "#1c7ed6"
+  },
+  "radii": {
+    "radius_sm": 2,
+    "radius_md": 3,
+    "radius_lg": 4,
+    "radius_xl": 4,
+    "control_radius": 2,
+    "sketch_mode_radius": 2
+  }
+}
