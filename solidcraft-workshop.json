@@ -7,17 +7,21 @@
       "licence": "MIT",
       "min_app_version": "0.71.0",
       "summary": "SolidWorks-inspired Dark and Light UI themes and companion settings profile for SolidCraft.",
-      "tags": [ 
+      "tags": [
         "theme",
-        "ui", 
-        "dark", 
+        "ui",
+        "dark",
         "light",
         "solidworks"
       ],
-      "files": [ 
+      "files": [
         {
           "asset": "sw-style-users-ui.zip",
           "role": "package"
+        },
+        {
+          "path": "sw-style-users-ui.profile.json",
+          "role": "attachment"
         },
         {
           "path": "screenshots/sw-dark.png",
