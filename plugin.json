@@ -1,7 +1,7 @@
 {
   "id": "sw-style-users-ui",
   "name": "SW-Style Users UI",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "min_host_version": "0.71.0",
   "description": "SolidWorks-inspired Dark and Light UI themes with crisp corners, technical graphite/silver chrome, and studio/3-point-faded viewport gradients.",
   "capabilities": [

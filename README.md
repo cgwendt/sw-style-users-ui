@@ -22,12 +22,22 @@ A familiar, technical look-and-feel starter pack for engineers coming to SolidCr
 ## Installation
 
 ### 1. Install the Theme Plugin
-1. Open SolidCraft and go to **Preferences → Plugins**.
-2. Click **Install from file…** and select `sw-style-users-ui.zip`.
-3. Enable **SW-Style Users UI**. Both **SW-Style Dark** and **SW-Style Light** will appear under **Preferences → Appearance → Theme**.
+- **From SolidCraft Workshop (easiest):** Click **Install** on the Workshop listing—SolidCraft downloads and extracts `sw-style-users-ui.zip` automatically.
+- **Manual install:** Open SolidCraft, go to **Preferences → Plugins**, click **Install from file…**, and select `sw-style-users-ui.zip` from the [latest GitHub Release](https://github.com/cgwendt/sw-style-users-ui/releases/latest).
+
+Once enabled, **SW-Style Dark** and **SW-Style Light** appear under **Preferences → Appearance → Theme**.
 
 ### 2. Import the Settings Profile (Recommended)
-1. Go to **Preferences → Settings Profiles** (or **File → Settings Profiles**).
+SolidCraft plugins only install themes automatically—settings profiles are imported separately. You can grab `sw-style-users-ui.profile.json` in either of two ways:
+
+- **Direct download:** [Download `sw-style-users-ui.profile.json`](https://raw.githubusercontent.com/cgwendt/sw-style-users-ui/main/sw-style-users-ui.profile.json) (right-click → *Save link as…*, or download it from the [latest GitHub Release](https://github.com/cgwendt/sw-style-users-ui/releases/latest)).
+- **Already bundled inside the installed plugin folder:**
+  - **Linux:** `~/.local/share/solidcraft/plugins/sw-style-users-ui/sw-style-users-ui.profile.json`
+  - **macOS:** `~/Library/Application Support/solidcraft/plugins/sw-style-users-ui/sw-style-users-ui.profile.json`
+  - **Windows:** `%APPDATA%\solidcraft\plugins\sw-style-users-ui\sw-style-users-ui.profile.json`
+
+Then in SolidCraft:
+1. Go to **Preferences → General → Settings profiles** (or **File → Settings Profiles**).
 2. Click **Import** and choose `sw-style-users-ui.profile.json`.
 3. Select **SW-Style Users UI** and click **Apply**.
 
